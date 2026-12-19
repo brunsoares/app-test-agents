@@ -1,0 +1,5 @@
+com\brunsoares\adapters\cli\ProductCliTest.class
+com\brunsoares\app\product\ProductTest.class
+com\brunsoares\adapters\api\ProductControllerTest.class
+com\brunsoares\adapters\db\ProductH2Test.class
+com\brunsoares\app\product\services\ProductServiceTest.class

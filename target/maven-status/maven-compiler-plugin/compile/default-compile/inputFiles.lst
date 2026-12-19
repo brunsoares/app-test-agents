@@ -1,0 +1,13 @@
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\adapters\api\ApiApplication.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\adapters\api\ProductController.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\adapters\cli\ProductCli.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\adapters\db\ProductH2.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\Main.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\enums\StatusProduct.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\interfaces\ProductImpl.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\interfaces\ProductPersistence.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\interfaces\ProductReader.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\interfaces\ProductServiceImpl.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\interfaces\ProductWriter.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\Product.java
+C:\Users\bruno\Desktop\app\src\main\java\com\brunsoares\app\product\services\ProductService.java

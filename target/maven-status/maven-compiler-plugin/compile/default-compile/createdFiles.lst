@@ -1,0 +1,14 @@
+com\brunsoares\app\Main.class
+com\brunsoares\app\product\interfaces\ProductPersistence.class
+com\brunsoares\adapters\cli\ProductCli.class
+com\brunsoares\app\product\interfaces\ProductReader.class
+com\brunsoares\adapters\api\ProductController.class
+com\brunsoares\app\product\enums\StatusProduct.class
+com\brunsoares\adapters\db\ProductH2.class
+com\brunsoares\app\product\interfaces\ProductWriter.class
+com\brunsoares\adapters\api\ApiApplication.class
+com\brunsoares\app\product\interfaces\ProductServiceImpl.class
+com\brunsoares\app\product\Product.class
+com\brunsoares\app\product\interfaces\ProductImpl.class
+com\brunsoares\adapters\api\ProductController$ProductRequest.class
+com\brunsoares\app\product\services\ProductService.class
